@@ -1,0 +1,34 @@
+*{
+    background-color:#25282b;
+
+}
+.login-container {
+  background-color:#25282b;
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 24px;
+  background: #25282b;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.8);
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  background-color:#25282b;
+}
+
+.login-box {
+  color: white;
+  background-color:#25282b;
+}
+
+.image-logo img {
+  margin-top: 20px;
+  width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}

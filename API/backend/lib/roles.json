@@ -1,0 +1,67 @@
+{
+    "superAdminRole": {
+        "total": true,
+        "roles": ["deleteProfile",
+            "seeOneUser",
+            "modifyMyProfile",
+            "deleteImage",
+            "deleteMyImage",
+            "deleteVideo",
+            "deleteMyVideo",
+            "invalidateUser",
+            "deleteUser",
+            "reportUser",
+            "uploaddoc",
+            "createImageData",
+            "getImageData",
+            "uploadGridFs",
+            "getImages"
+            ]
+    },
+    "adminRole": {
+        "total": false,
+        "roles": [
+            "deleteProfile",
+            "seeOneUser",
+            "modifyMyProfile",
+            "deleteImage",
+            "deleteMyImage",
+            "deleteVideo",
+            "deleteMyVideo",
+            "invalidateUser",
+            "deleteUser",
+            "reportUser",
+            "uploadPhoto",
+            "uploadImage",
+            "uploaddoc",
+            "createImageData",
+            "uploaddoc",
+            "uploadVideo",
+            "getImageData",
+            "uploadGridFs",
+            "getImages"
+        ]
+    },
+    "normalUser":{
+        "total": false,
+        "roles":  [
+            "seeOneUser",
+            "modifyMyProfile",
+            "deleteMyImage",
+            "deleteMyVideo",
+            "reportUser",
+            "uploadImage",
+            "uploadPhoto",
+            "createImageData",
+            "uploaddoc",
+            "uploadVideo",
+            "getImageData",
+            "uploadGridFs",
+            "getImages"
+        ]
+    },
+    "noRoles":{
+        "total": false,
+        "roles":[]
+    }
+}

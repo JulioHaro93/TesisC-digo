@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #25282b;
+}
+
+/* frontend/styles/Ephemeroptera.css */
+.content-ephemeroptera img {
+  width: 100%;
+  height: auto;
+  max-width: 600px; /* opcional: evita que sea demasiado grande en pantallas grandes */
+  display: block;
+  margin: 0 auto; /* centra horizontalmente */
+  border-radius: 12px; /* opcional */
+}
+
+/* Responsivo: adapta según tamaño de pantalla */
+@media (max-width: 768px) {
+  .content-ephemeroptera img {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .content-ephemeroptera img {
+    max-width: 100%;
+  }
+}

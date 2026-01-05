@@ -1,0 +1,89 @@
+{
+  "Baetidae": [{ "orden": "Ephemeroptera", "bmwp": 3 }],
+  "Caenidae": [{ "orden": "Ephemeroptera", "bmwp": 4 }],
+  "Heptageniidae": [{ "orden": "Ephemeroptera", "bmwp": 6 }],
+  "Leptohyphidae": [{ "orden": "Ephemeroptera", "bmwp": 3 }],
+  "Leptophlebiidae": [{ "orden": "Ephemeroptera", "bmwp": 3 }],
+  
+  "Perlidae": [{ "orden": "Plecoptera", "bmwp": 6 }],
+  
+  "Calopterygidae": [{ "orden": "Odonata", "bmwp": 7 }],
+  "Coenagrionidae": [{ "orden": "Odonata", "bmwp": 3 }],
+  "Heteragrionidae": [{ "orden": "Odonata", "bmwp": 7 }],
+  "Platystictidae": [{ "orden": "Odonata", "bmwp": 6 }],
+  "Polythoridae": [{ "orden": "Odonata", "bmwp": 9 }],
+  "Gomphidae": [{ "orden": "Odonata", "bmwp": 5 }],
+  "Libellulidae": [{ "orden": "Odonata", "bmwp": 2 }],
+  
+  "Calamoceratidae": [{ "orden": "Trichoptera", "bmwp": 9 }],
+  "Ecnomidae": [{ "orden": "Trichoptera", "bmwp": 8 }],
+  "Glossosomatidae": [{ "orden": "Trichoptera", "bmwp": 6 }],
+  "Helicopsychidae": [{ "orden": "Trichoptera", "bmwp": 4 }],
+  "Hydrobiosidae": [{ "orden": "Trichoptera", "bmwp": 7 }],
+  "Hydropsychidae": [{ "orden": "Trichoptera", "bmwp": 2 }],
+  "Hydroptilidae": [{ "orden": "Trichoptera", "bmwp": 2 }],
+  "Lepidostomatidae": [{ "orden": "Trichoptera", "bmwp": 6 }],
+  "Leptoceridae": [{ "orden": "Trichoptera", "bmwp": 5 }],
+  "Odontoceridae": [{ "orden": "Trichoptera", "bmwp": 4 }],
+  "Philopotamidae": [{ "orden": "Trichoptera", "bmwp": 6 }],
+  "Polycentropodidae": [{ "orden": "Trichoptera", "bmwp": 7 }],
+  "Xiphocentronidae": [{ "orden": "Trichoptera", "bmwp": 7 }],
+  
+  "Dytiscidae": [{ "orden": "Coleoptera", "bmwp": 8 }],
+  "Elmidae": [{ "orden": "Coleoptera", "bmwp": 3 }],
+  "Hydrophilidae": [{ "orden": "Coleoptera", "bmwp": 3 }],
+  "Hydroscaphidae": [{ "orden": "Coleoptera", "bmwp": 7 }],
+  "Limnichidae": [{ "orden": "Coleoptera", "bmwp": 5 }],
+  "Psephenidae": [{ "orden": "Coleoptera", "bmwp": 4 }],
+  "Ptilodactylidae": [{ "orden": "Coleoptera", "bmwp": 7 }],
+  "Scirtidae": [{ "orden": "Coleoptera", "bmwp": 5 }],
+  "Staphylinidae": [{ "orden": "Coleoptera", "bmwp": 8 }],
+  
+  "Blephariceridae": [{ "orden": "Diptera", "bmwp": 8 }],
+  "Ceratopogonidae": [{ "orden": "Diptera", "bmwp": 1 }],
+  "Chironomidae": [{ "orden": "Diptera", "bmwp": 2 }],
+  "Culicidae": [{ "orden": "Diptera", "bmwp": 1 }],
+  "Empididae": [{ "orden": "Diptera", "bmwp": 6 }],
+  "Muscidae": [{ "orden": "Diptera", "bmwp": 1 }],
+  "Psychodidae": [{ "orden": "Diptera", "bmwp": 3 }],
+  "Simuliidae": [{ "orden": "Diptera", "bmwp": 6 }],
+  "Stratiomyidae": [{ "orden": "Diptera", "bmwp": 5 }],
+  "Syrphidae": [{ "orden": "Diptera", "bmwp": 1 }],
+  "Tabanidae": [{ "orden": "Diptera", "bmwp": 7 }],
+  "Tipulidae": [{ "orden": "Diptera", "bmwp": 2 }],
+  
+  "Belostomatidae": [{ "orden": "Hemiptera", "bmwp": 3 }],
+  "Hebridae": [{ "orden": "Hemiptera", "bmwp": 6 }],
+  "Mesoveliidae": [{ "orden": "Hemiptera", "bmwp": 7 }],
+  "Naucoridae": [{ "orden": "Hemiptera", "bmwp": 3 }],
+  "Ochteridae": [{ "orden": "Hemiptera", "bmwp": 9 }],
+  "Vellidae": [{ "orden": "Hemiptera", "bmwp": 4 }],
+  
+  "Atyidae": [{ "orden": "Crustacea-Decapoda", "bmwp": 3 }],
+  "Palaemonidae": [{ "orden": "Crustacea-Decapoda", "bmwp": 4 }],
+  "Pseudothelphusidae": [{ "orden": "Crustacea-Decapoda", "bmwp": 4 }],
+  
+  "Hyalellidae": [{ "orden": "Crustacea-Amphipoda", "bmwp": 7 }],
+  
+  "Isopoda": [{ "orden": "Crustacea-Isopoda", "bmwp": 3 }],
+  
+  "Hydracarina": [{ "orden": "Arachnida", "bmwp": 4 }],
+  
+  "Collembola": [{ "orden": "Collembola", "bmwp": 6 }],
+  
+  "Ampullaridae": [{ "orden": "Mollusca-Gastropoda", "bmwp": 8 }],
+  "Ancylidae": [{ "orden": "Mollusca-Gastropoda", "bmwp": 4 }],
+  "Hydrobiidae": [{ "orden": "Mollusca-Gastropoda", "bmwp": 5 }],
+  "Physidae": [{ "orden": "Mollusca-Gastropoda", "bmwp": 3 }],
+  "Lymnaeidae": [{ "orden": "Mollusca-Gastropoda", "bmwp": 5 }],
+  "Planorbidae": [{ "orden": "Mollusca-Gastropoda", "bmwp": 3 }],
+  "Thiaridae": [{ "orden": "Mollusca-Gastropoda", "bmwp": 4 }],
+  "Neritidae": [{ "orden": "Mollusca-Gastropoda", "bmwp": 3 }],
+  
+  "Corbiculidae": [{ "orden": "Mollusca-Bivalvia", "bmwp": 7 }],
+  "Sphaeriidae": [{ "orden": "Mollusca-Bivalvia", "bmwp": 7 }],
+  
+  "Tubificidae": [{ "orden": "Annelida-Oligochaeta", "bmwp": 1 }],
+  "Polychaeta": [{ "orden": "Annelida-Polychaeta", "bmwp": 3 }],
+  "Planariidae": [{ "orden": "Platyhelminthes", "bmwp": 5 }]
+}
